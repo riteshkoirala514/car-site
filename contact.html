@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact — AURELIA Modena</title>
+<meta name="description" content="Begin a commission, schedule an atelier visit, or speak with our press team." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-row">
+    <a href="index.html" class="brand">AURELIA<span>·</span>MODENA</a>
+    <nav class="primary-nav">
+      <a href="aurelia-s1.html">Aurelia S1</a>
+      <a href="coupe.html">Coupé Mulsane</a>
+      <a href="restomod.html">Pantera Reborn</a>
+      <a href="defender.html">Outlander V8</a>
+      <a href="motorbikes.html">Motorbikes</a>
+      <a href="company.html">Company</a>
+      <a href="studios.html">Studios</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <button class="menu-toggle" aria-label="Open menu"></button>
+  </div>
+</header>
+<aside class="drawer"><ul>
+  <li><a href="aurelia-s1.html">Aurelia S1</a></li>
+  <li><a href="coupe.html">Coupé Mulsane</a></li>
+  <li><a href="restomod.html">Pantera Reborn</a></li>
+  <li><a href="defender.html">Outlander V8</a></li>
+  <li><a href="motorbikes.html">Motorbikes</a></li>
+  <li><a href="company.html">Company</a></li>
+  <li><a href="studios.html">Studios</a></li>
+  <li><a href="contact.html">Contact</a></li>
+</ul></aside>
+
+<!-- TOP -->
+<section class="page-top">
+  <div class="container">
+    <p class="crumbs reveal"><a href="index.html">Home</a> &nbsp;/&nbsp; Contact</p>
+    <p class="eyebrow reveal" style="margin-top: 24px;">Speak with the atelier</p>
+    <h1 class="h-lg reveal" style="margin-top: 18px; max-width: 14ch;">Begin a conversation.</h1>
+    <p class="lead reveal" style="margin-top: 18px;">A commission begins with a conversation, not a price list. Tell us about the car you'd like to drive — we'll come back within 48 hours.</p>
+  </div>
+</section>
+
+<!-- FORM + DETAILS -->
+<section style="padding-top: 40px;">
+  <div class="container">
+    <div class="spec-grid" style="align-items: start;">
+      <form id="contact-form" class="reveal" novalidate>
+        <div class="form-grid">
+          <div class="field"><label for="firstname">First name *</label><input type="text" id="firstname" name="firstname" required /></div>
+          <div class="field"><label for="lastname">Last name *</label><input type="text" id="lastname" name="lastname" required /></div>
+          <div class="field"><label for="email">Email *</label><input type="email" id="email" name="email" required /></div>
+          <div class="field"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" /></div>
+          <div class="field"><label for="country">Country</label><input type="text" id="country" name="country" /></div>
+          <div class="field">
+            <label for="interest">Interest</label>
+            <select id="interest" name="interest">
+              <option>General enquiry</option>
+              <option>Aurelia S1</option>
+              <option>Coupé Mulsane</option>
+              <option>Pantera Reborn</option>
+              <option>Outlander V8</option>
+              <option>Motorbikes</option>
+              <option>Spyder Lalia (one-off)</option>
+              <option>Press / Media</option>
+              <option>Careers</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="message">Tell us about the project</label>
+            <textarea id="message" name="message" rows="5" placeholder="A few sentences about how you'd use the car, your timeline, any thoughts on specification…"></textarea>
+          </div>
+          <div class="field full">
+            <label class="checkbox">
+              <input type="checkbox" required />
+              <span>I consent to AURELIA Modena processing this enquiry under its Privacy Policy.</span>
+            </label>
+          </div>
+        </div>
+        <button class="btn" type="submit" style="margin-top: 28px;">Send enquiry <span class="arrow"></span></button>
+        <p class="form-feedback" aria-live="polite"></p>
+      </form>
+
+      <aside class="reveal">
+        <h3 class="h-sm" style="margin-bottom: 18px;">Direct lines</h3>
+        <ul class="spec-list">
+          <li><span>Atelier (Modena)</span><span>+39 059 000 4747</span></li>
+          <li><span>Cotswolds studio</span><span>+44 1451 000 022</span></li>
+          <li><span>Dubai client house</span><span>+971 4 000 4747</span></li>
+          <li><span>General</span><span>atelier@aurelia-modena.example</span></li>
+          <li><span>Press</span><span>press@aurelia-modena.example</span></li>
+          <li><span>Careers</span><span>careers@aurelia-modena.example</span></li>
+        </ul>
+
+        <h3 class="h-sm" style="margin: 36px 0 18px;">Visit us</h3>
+        <p class="muted" style="font-size: 14px;">Via dei Maestri Carrozzieri 12<br />41124 Modena · Italia</p>
+        <p class="muted" style="font-size: 14px; margin-top: 12px;">By appointment only. We host private visits Tuesday through Saturday.</p>
+
+        <div class="socials" style="margin-top: 28px;">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="YouTube">YT</a>
+          <a href="#" aria-label="LinkedIn">IN</a>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- MAP-LIKE BANNER -->
+<section style="padding: 0; margin-top: 80px;">
+  <a href="https://www.google.com/maps/place/Modena,+Italy" target="_blank" rel="noopener" style="display:block; position: relative; height: 60vh; overflow: hidden;">
+    <img src="https://images.unsplash.com/photo-1611001146569-d7d5d8b8b9e2?auto=format&fit=crop&w=2000&q=80" alt="Modena map" style="width: 100%; height: 100%; object-fit: cover; filter: grayscale(.3) brightness(.5);" />
+    <div style="position: absolute; inset: 0; display: grid; place-items: center; text-align: center; padding: 24px;">
+      <div>
+        <p class="eyebrow" style="color: var(--accent);">44.6471° N · 10.9252° E</p>
+        <h2 class="h-lg" style="margin: 18px 0;">Find us in Modena.</h2>
+        <span class="btn btn-ghost">Open in Maps <span class="arrow"></span></span>
+      </div>
+    </div>
+  </a>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">AURELIA<span>·</span>MODENA</a>
+        <p>Via dei Maestri Carrozzieri 12 · 41124 Modena · Italia</p>
+        <p style="margin-top: 8px;">+39 059 000 4747 · atelier@aurelia-modena.example</p>
+        <div class="socials"><a href="#">IG</a><a href="#">FB</a><a href="#">YT</a><a href="#">IN</a></div>
+      </div>
+      <div><h5>Vehicles</h5><ul>
+        <li><a href="aurelia-s1.html">Aurelia S1</a></li>
+        <li><a href="coupe.html">Coupé Mulsane</a></li>
+        <li><a href="restomod.html">Pantera Reborn</a></li>
+        <li><a href="defender.html">Outlander V8</a></li>
+        <li><a href="motorbikes.html">Motorbikes</a></li>
+      </ul></div>
+      <div><h5>Atelier</h5><ul>
+        <li><a href="company.html">Company</a></li>
+        <li><a href="studios.html">Studios</a></li>
+        <li><a href="company.html#process">Process</a></li>
+        <li><a href="contact.html">Press</a></li>
+        <li><a href="contact.html">Careers</a></li>
+      </ul></div>
+      <div>
+        <h5>Newsletter</h5>
+        <p style="color:var(--ink-dim); font-size:14px; margin-bottom:14px;">Quarterly dispatches.</p>
+        <form onsubmit="event.preventDefault(); this.querySelector('button').textContent='Subscribed ✓';">
+          <div class="field"><input type="email" placeholder="your@email" required /></div>
+          <button class="btn" style="margin-top:14px;">Subscribe <span class="arrow"></span></button>
+        </form>
+      </div>
+    </div>
+    <div class="legal"><span>© 2026 Aurelia Modena S.p.A.</span><span><a href="#">Privacy</a> · <a href="#">Cookies</a> · <a href="#">Terms</a></span></div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox"><button class="lightbox-close">×</button><img id="lightbox-img" alt="" /></div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
